@@ -366,6 +366,14 @@ h2 {
   text-decoration-color: currentColor;
 }
 
+.compact .t a + a {
+  margin-left: 8px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
 .compact .v {
   color: var(--muted);
   font-family: var(--mono);
